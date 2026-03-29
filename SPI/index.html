@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uma Mensagem.</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #620067;
+      --secondary: #a78bfa;
+      --dark: #0f172a;
+      --light: #f8fafc;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--dark);
+    }
+
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: rgba(217, 169, 229, 0.6);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+      z-index: 1000;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #0c0c0c;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: radial-gradient(circle at top, #71016a, #7c3aed);
+      color: rgb(255, 254, 255);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* PARTICLES */
+    .particle {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: #f210b6;
+      border-radius: 50%;
+      opacity: 0.6;
+      animation: float 10s infinite linear;
+    }
+
+    @keyframes float {
+      from { transform: translateY(0); }
+      to { transform: translateY(-100vh); }
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      z-index: 2;
+    }
+
+    header p {
+      z-index: 2;
+    }
+
+    section {
+      padding: 100px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 35px;
+      box-shadow: 0 15px 40px rgba(124,58,237,0.1);
+      transition: all 0.4s ease;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    .card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .card:hover {
+      transform: translateY(-20px) scale(1.01);
+      box-shadow: 0 25px 60px rgba(124,58,237,0.2);
+    }
+
+    h2 {
+      color: var(--primary);
+      margin-bottom: 15px;
+    }
+
+    .timeline {
+      border-left: 3px solid var(--primary);
+      padding-left: 20px;
+    }
+
+    .timeline div {
+      margin-bottom: 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.08);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 28px;
+      border-radius: 30px;
+      background: var(--primary);
+      color: rgb(22, 21, 21);
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #d5cee1;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #c0b2b2;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <strong>Pra Você</strong>
+    <div>
+      <a href="#historia">História</a>
+      <a href="#timeline">Linha do Tempo</a>
+      <a href="#momentos">Momentos</a>
+      <a href="#final">Mensagem</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Oi, isabelle.</h1>
+    <p>usando da melhor forma o que eu aprendi...</p>
+  </header>
+
+  <section id="historia">
+    <div class="container grid">
+      <div class="card">
+        <h2>Nossa História</h2>
+        <p>Não foram apenas 4 meses de namoro, foram quase 8 meses de muito amor envolvido. Desde que você entrou na  minha vida, tu vem transformando ela de tal forma...</p>
+        <dr>Te "perder" foi como deixar uma parte de mim existir, o que eu tanto temia, o que eu tanto tinha medo, aconteceu em poucos instantes.</dr>
+        <p>Mas não vamos começar toda essa história se de novo, eu quero te contar o quão bom foram esses momentos.</p>
+        <p>Você me provou que um ser humano vai muito além do que sentimentos rasos, você é a prova viva de que existem pessoas cheias de camadas e complexidade.</p>
+        <p>Você foi a pessoa que mais depositou carinho na minha vida sem ser os meus pais, mostrou que o amor cura.</p>
+        <p>Eu te amo e nesses dias eu venho tentando esconder isso de você, tentando achar erros que me condenaram a passar por esse momento.</p>
+        <p>Eu me lembro cada sentimento que eu tive ao te conhecer, o destino, cada sequência de eventos que vivemos juntos.</p>
+        <p>Lembro do quão acelerado eu fui em colocar certas coisas afrente de nós.</p>
+      </div>
+
+      <div class="card">
+        <h2>O que eu aprendi</h2>
+        <p>Aprendi que o amor é algo tão complexo, tão cheio de camadas, que não tem como explicar ele em palavras, não tem como explicar ele em ações, não tem como explica ele em nada, ele simplesmente é.</p>
+        <p>Eu caí na realidade de que sem você, sem o seu amor, eu não sou nada...</p>
+        <p>Eu fui capaz de compreender o quanto eu quero viver do seu lado.</p>
+        <p>Que meus erros não seram apagados e que eu devo pagar por cada ato que eu tive, por não te ouvir, por não te sentir da forma certa.</p>
+        <p>Eu só tenho que te pedir perdão, mas também dizer que eu vou lutar pelo nosso amor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="container">
+      <div class="card">
+        <h2>Linha do Tempo</h2>
+        <div class="timeline">
+          <div>💜 Quando nos conhecemos: Por volta de meados de setembro de 2025, não existe uma data específica.</div>
+          <div>💜 Nosso melhor momento: Sem dúvida, 24/12/2025.</div>
+          <div>💜 O que me fez refletir: Não consigo viver sem você.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <section id="historia">
+    <div class="container grid">
+      <div class="card">
+        <h2>Momentos</h2>
+        <p>Infelizmente, não tivemos tantos grandes momentos, eu esperei muito pelos seus 18 anos e acabei deixando de viver muita coisa.</p>
+        <p>Mas eu ainda quero te dar flores, fazer mais bolos pra você, te levar num jantar, numa praia, ver o pôr do sol juntos, assitir filmes agarradinhos, ter um casal de filhos e fazer você aceitar que o nome dele vai ser Ronaldo... Por mais que pareçam momentos "normais" e que talvez tudo isso não passe de ilusões na minha mente, eu ainda quero sentir cada segundo ao seu lado.</p>
+        <p>Eu fui capaz de fazer coisas que a um tempo atrás eu nunca faria por ninguém... Desculpa Isabelle, desculpe por cada angústia que você criou por mim.</p>
+      </div>
+
+  <section id="final">
+    <div class="container">
+      <div class="card">
+        <h2>Sem pressão</h2>
+        <p>Se fizer sentido pra você, eu vou estar aqui.</p>
+        <p>como eu falei e repito, se priorize.</p>
+        <a href="#" class="btn">Falar comigo</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Feito para o meu amor, Isabelle da Silva Santos.
+  </footer>
+
+  <script>
+    const cards = document.querySelectorAll('.card');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    });
+
+    cards.forEach(card => observer.observe(card));
+
+    // PARTICLES
+    for (let i = 0; i < 30; i++) {
+      let p = document.createElement('div');
+      p.classList.add('particle');
+      p.style.left = Math.random() * 100 + '%';
+      p.style.animationDuration = (5 + Math.random() * 10) + 's';
+      document.querySelector('header').appendChild(p);
+    }
+  </script>
+
+</body>
+</html>
